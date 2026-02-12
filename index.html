@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MSK Travels | Discover Elegance</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+/* Hero fade + slight zoom */
+@keyframes heroFade {
+    0% { opacity: 0; transform: scale(1.05); }
+    100% { opacity: 1; transform: scale(1); }
+}
+.hero-animate {
+    animation: heroFade 1.8s ease-out forwards;
+}
+
+/* Card lift effect */
+.card-elegant {
+    transition: all 0.4s ease;
+}
+.card-elegant:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* Pricing hover */
+.price-hover {
+    transition: all 0.3s ease;
+}
+.price-hover:hover {
+    border-color: #10b981;
+    transform: scale(1.04);
+}
+</style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 font-serif">
+
+<!-- HEADER -->
+<header class="fixed w-full bg-white/80 backdrop-blur-md shadow-sm z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+        <h1 class="text-2xl font-bold text-blue-900 tracking-wide">MSK Travels</h1>
+        <nav>
+            <ul class="flex space-x-8 text-gray-700 font-medium">
+                <li><a href="#" class="hover:text-emerald-600 transition">Home</a></li>
+                <li><a href="#destinations" class="hover:text-emerald-600 transition">Destinations</a></li>
+                <li><a href="#packages" class="hover:text-emerald-600 transition">Packages</a></li>
+                <li><a href="#contact" class="hover:text-emerald-600 transition">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="h-screen bg-cover bg-center flex items-center justify-center relative"
+style="background-image: url('https://images.unsplash.com/photo-1491553895911-0055eca6402d');">
+
+    <div class="absolute inset-0 bg-gradient-to-r from-blue-900/70 to-emerald-800/60"></div>
+
+    <div class="relative text-center text-white px-6 hero-animate">
+        <h2 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+            Discover the Art of Travel
+        </h2>
+        <p class="text-lg md:text-xl mb-8">
+            Curated journeys crafted with elegance and comfort.
+        </p>
+        <a href="#packages" class="bg-emerald-500 hover:bg-emerald-600 px-8 py-3 rounded-full text-white font-semibold transition shadow-lg">
+            Explore Packages
+        </a>
+    </div>
+</section>
+
+<!-- DESTINATIONS -->
+<section id="destinations" class="py-20 max-w-7xl mx-auto px-6">
+    <h2 class="text-4xl font-bold text-center text-blue-900 mb-14">Signature Destinations</h2>
+
+    <div class="grid md:grid-cols-3 gap-10">
+
+        <!-- Italy -->
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-elegant">
+            <img src="https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba" class="h-64 w-full object-cover">
+            <div class="p-6">
+                <h3 class="text-2xl font-semibold mb-3">Amalfi Coast, Italy</h3>
+                <p class="text-gray-600">Cliffside beauty, turquoise waters, and Mediterranean luxury await.</p>
+            </div>
+        </div>
+
+        <!-- Switzerland -->
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-elegant">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" class="h-64 w-full object-cover">
+            <div class="p-6">
+                <h3 class="text-2xl font-semibold mb-3">Swiss Alps</h3>
+                <p class="text-gray-600">Experience pristine mountains, scenic railways, and alpine charm.</p>
+            </div>
+        </div>
+
+        <!-- Maldives -->
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-elegant">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" class="h-64 w-full object-cover">
+            <div class="p-6">
+                <h3 class="text-2xl font-semibold mb-3">Maldives</h3>
+                <p class="text-gray-600">Overwater villas, crystal-clear lagoons, and unmatched serenity.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- PACKAGES -->
+<section id="packages" class="py-20 bg-blue-50">
+    <h2 class="text-4xl font-bold text-center text-blue-900 mb-14">Luxury Packages</h2>
+
+    <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10 px-6">
+
+        <!-- Essential -->
+        <div class="bg-white rounded-2xl border-2 border-gray-200 p-10 text-center price-hover">
+            <h3 class="text-xl font-semibold mb-4">Essential</h3>
+            <p class="text-4xl font-bold text-blue-900 mb-6">$799</p>
+            <ul class="space-y-3 mb-8 text-gray-600">
+                <li>4 Nights Stay</li>
+                <li>Airport Transfers</li>
+                <li>City Excursions</li>
+            </ul>
+            <button class="bg-blue-900 hover:bg-emerald-600 text-white px-6 py-3 rounded-full transition">
+                Book Now
+            </button>
+        </div>
+
+        <!-- Elite (Best Value) -->
+        <div class="bg-white rounded-2xl border-4 border-emerald-500 p-10 text-center shadow-xl scale-105">
+            <h3 class="text-xl font-semibold mb-4 text-emerald-600">Elite ★ Best Value</h3>
+            <p class="text-4xl font-bold text-emerald-600 mb-6">$1399</p>
+            <ul class="space-y-3 mb-8 text-gray-600">
+                <li>6 Nights Luxury Stay</li>
+                <li>Private Guided Tours</li>
+                <li>All Meals Included</li>
+            </ul>
+            <button class="bg-emerald-500 hover:bg-blue-900 text-white px-6 py-3 rounded-full transition">
+                Book Now
+            </button>
+        </div>
+
+        <!-- Royal -->
+        <div class="bg-white rounded-2xl border-2 border-gray-200 p-10 text-center price-hover">
+            <h3 class="text-xl font-semibold mb-4">Royal</h3>
+            <p class="text-4xl font-bold text-blue-900 mb-6">$2499</p>
+            <ul class="space-y-3 mb-8 text-gray-600">
+                <li>8 Nights Premium Resort</li>
+                <li>Private Chauffeur</li>
+                <li>VIP Experiences</li>
+            </ul>
+            <button class="bg-blue-900 hover:bg-emerald-600 text-white px-6 py-3 rounded-full transition">
+                Book Now
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact" class="bg-blue-900 text-white py-10">
+    <div class="max-w-6xl mx-auto text-center px-6">
+        <h3 class="text-2xl font-semibold mb-4">MSK Travels</h3>
+        <p class="mb-2">Luxury Travel Curated Just For You</p>
+        <p class="mb-2">info@msktravels.com | +1 987 654 3210</p>
+
+        <div class="flex justify-center space-x-6 mt-6">
+            <a href="#" class="hover:text-emerald-400 transition">Facebook</a>
+            <a href="#" class="hover:text-emerald-400 transition">Instagram</a>
+            <a href="#" class="hover:text-emerald-400 transition">LinkedIn</a>
+        </div>
+
+        <p class="mt-6 text-sm text-gray-300">© 2026 MSK Travels. All rights reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>
